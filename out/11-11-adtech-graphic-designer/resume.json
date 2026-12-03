@@ -1,0 +1,71 @@
+{
+  "headline": "Visual Designer",
+  "tagline": "Visual designer with 1.5+ years building brand kits and high-engagement social campaigns for startups and agencies.",
+  "skills": [
+    {
+      "label": "Design & Branding",
+      "items": "Visual Identity, Branding, Typography, Layout, Print Production, Social/Marketing Creative"
+    },
+    {
+      "label": "Tools",
+      "items": "Photoshop, Illustrator, Figma, CorelDRAW, Framer, Webflow, ChatGPT, Adobe Firefly"
+    }
+  ],
+  "experience": [
+    {
+      "company": "Ascent Business Solutions",
+      "title": "Graphic Designer",
+      "location": "Nagpur, Maharashtra, India",
+      "dates": "Jul 2025 \u2013 present",
+      "bullets": [
+        "Produced 100+ digital and print creatives for employee engagement, branding, recruitment, and corporate communications.",
+        "Built reusable design templates and visual systems that cut turnaround time and repetitive work.",
+        "Designed banners, standees, certificates, ID cards, presentations, and marketing collateral.",
+        "Worked with HR and management stakeholders, maintaining low revision cycles.",
+        "Managed print-ready file preparation including bleed, sizing, and colour accuracy."
+      ]
+    },
+    {
+      "company": "AT Creation",
+      "title": "UI/UX Designer",
+      "location": "Nagpur, Maharashtra, India",
+      "dates": "Sep 2022 \u2013 Mar 2023",
+      "bullets": [
+        "Designed logos, visual identity systems, and brand guidelines for early-stage businesses and startups.",
+        "Created social campaigns, branding assets, and brochures for startups and SMBs.",
+        "Conducted usability testing and applied findings to user flows and interface usability.",
+        "Handled wireframing and prototyping for digital product visuals.",
+        "Collaborated with developers and stakeholders on design-to-development handoff."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Social Campaign for Fashion Brand",
+      "dates": "Apr 2024",
+      "bullets": [
+        "Created an Instagram and Facebook series that delivered a 15% increase in follower engagement.",
+        "Translated brand strategies into visual content and social assets."
+      ]
+    },
+    {
+      "name": "AT Creation Startup Branding Kit",
+      "dates": "Sep\u2013Oct 2023",
+      "bullets": [
+        "Developed comprehensive branding kit including logo, typography, and color palette."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "RGCERT Chandrapur (Dr. Babasaheb Ambedkar Technological University)",
+      "detail": "B.Tech Computer Science, CGPA 8.03. Systems thinking and technical feasibility foundation.",
+      "dates": "June 2020 \u2013 June 2024"
+    }
+  ],
+  "emphasis": "Led with commercial social campaign experience, brand kit creation, and digital creative production to match the agency's need for scroll-stopping content across social platforms.",
+  "omitted": [
+    "Bounceless UX case study \u2014 omitted as this is a graphic design role focused on digital marketing, not product UX.",
+    "Miro, Notion, and usability testing details \u2014 omitted as they belong to product UX rather than graphic design."
+  ]
+}
