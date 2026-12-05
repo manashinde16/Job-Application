@@ -1,0 +1,76 @@
+{
+  "headline": "Visual Designer",
+  "tagline": "Visual designer with experience building digital and print marketing assets, reusable templates, and cohesive brand identities.",
+  "skills": [
+    {
+      "label": "Design & Layout",
+      "items": "Figma, Illustrator, Photoshop, CorelDRAW, typography, layout, visual hierarchy, print production"
+    },
+    {
+      "label": "Digital & Brand",
+      "items": "Branding and visual identity, social/marketing creative, reusable templates, design systems, responsive design"
+    },
+    {
+      "label": "Tools & Workflow",
+      "items": "Framer, Webflow, Miro, Notion, AI-assisted workflows (ChatGPT, Adobe Firefly)"
+    }
+  ],
+  "experience": [
+    {
+      "company": "Ascent Business Solutions",
+      "title": "Graphic Designer",
+      "location": "Nagpur, India",
+      "dates": "Jul 2025 \u2013 present",
+      "bullets": [
+        "Produced 100+ digital and print creatives for employee engagement, branding, recruitment, onboarding, and corporate communications.",
+        "Built reusable design templates and visual systems that cut turnaround time and repetitive work.",
+        "Designed banners, standees, certificates, ID cards, presentations, and marketing collateral.",
+        "Collaborated with HR and management stakeholders to deliver assets with low revision cycles.",
+        "Managed print-ready files focusing on bleed, sizing, and colour accuracy while applying typography, colour systems, and layout principles.",
+        "Utilized AI-assisted workflows including ChatGPT and Adobe Firefly for ideation and exploration."
+      ]
+    },
+    {
+      "company": "AT Creation",
+      "title": "UI/UX Designer",
+      "location": "Nagpur, India",
+      "dates": "Sep 2022 \u2013 Mar 2023",
+      "bullets": [
+        "Created logos, visual identity systems, and brand guidelines for early-stage businesses and startups.",
+        "Designed social campaigns, branding assets, and brochures for startups and SMBs.",
+        "Conducted usability testing and fed findings back into user flows and interface usability.",
+        "Developed wireframes and prototypes for product interfaces.",
+        "Worked with developers and stakeholders on design-to-development handoff.",
+        "Utilized Photoshop and Illustrator for product visuals and marketing assets."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Social Campaign for a Fashion Brand",
+      "dates": "Apr 2024",
+      "bullets": [
+        "Executed an Instagram and Facebook series that achieved a 15% increase in follower engagement."
+      ]
+    },
+    {
+      "name": "Branding Kit for AT Creation Startup",
+      "dates": "Sep \u2013 Oct 2023",
+      "bullets": [
+        "Developed logo, typography, and color palette for internal startup branding."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "RGCERT Chandrapur (Dr. Babasaheb Ambedkar Technological University)",
+      "detail": "B.Tech Computer Science, CGPA 8.03",
+      "dates": "June 2020 \u2013 June 2024"
+    }
+  ],
+  "emphasis": "Led with her recent graphic design and template-building experience at Ascent Business Solutions, directly matching the requirements for visual asset creation and template design.",
+  "omitted": [
+    "Bounceless UX case study omitted as it focuses on product UX rather than graphic design assets.",
+    "Webflow and Framer skills moved to tools group as they are secondary to the visual design focus of this internship."
+  ]
+}
