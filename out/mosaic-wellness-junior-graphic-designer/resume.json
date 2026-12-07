@@ -1,0 +1,69 @@
+{
+  "headline": "Junior Graphic Designer",
+  "tagline": "Graphic designer with experience delivering 100+ digital and print marketing assets and AI-assisted workflows.",
+  "skills": [
+    {
+      "label": "Design Tools",
+      "items": "Figma, Illustrator, Photoshop, CorelDRAW, Adobe Firefly, ChatGPT"
+    },
+    {
+      "label": "Core Competencies",
+      "items": "Digital & Print Creatives, Branding & Visual Identity, Typography, Layout, Print Production, AI-Assisted Workflows"
+    }
+  ],
+  "experience": [
+    {
+      "company": "Ascent Business Solutions",
+      "title": "Graphic Designer",
+      "location": "Nagpur, India",
+      "dates": "Jul 2025 \u2013 present",
+      "bullets": [
+        "Produced 100+ digital and print creatives spanning employee engagement, branding, recruitment, and corporate communications.",
+        "Built reusable design templates and visual systems that cut turnaround time and repetitive work.",
+        "Designed marketing collateral, presentations, and print-ready files managing bleed, sizing, and colour accuracy.",
+        "Utilised AI-assisted workflows including ChatGPT and Adobe Firefly for ideation and visual exploration.",
+        "Collaborated with HR and management stakeholders to maintain low revision cycles."
+      ]
+    },
+    {
+      "company": "AT Creation",
+      "title": "UI/UX Designer",
+      "location": "Nagpur, India",
+      "dates": "Sep 2022 \u2013 Mar 2023",
+      "bullets": [
+        "Created logos, visual identity systems, and brand guidelines for early-stage businesses and startups.",
+        "Designed social campaigns, branding assets, and brochures for SMBs.",
+        "Developed product visuals and marketing assets using Photoshop and Illustrator.",
+        "Worked with stakeholders on design-to-development handoff."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Fashion Brand Social Campaign",
+      "dates": "Apr 2024",
+      "bullets": [
+        "Executed an Instagram and Facebook series that achieved a 15% increase in follower engagement."
+      ]
+    },
+    {
+      "name": "AT Creation Startup Branding Kit",
+      "dates": "Sep\u2013Oct 2023",
+      "bullets": [
+        "Designed a comprehensive branding kit including logo, typography, and color palette."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "RGCERT Chandrapur (Dr. Babasaheb Ambedkar Technological University)",
+      "detail": "B.Tech Computer Science, CGPA 8.03",
+      "dates": "June 2020 \u2013 June 2024"
+    }
+  ],
+  "emphasis": "Led with her marketing creative volume and template system work from Ascent Business Solutions to align directly with Mosaic Wellness's Junior Graphic Designer role requirements.",
+  "omitted": [
+    "Usability testing, wireframing, and prototyping from AT Creation left out as they are product/UX focused rather than graphic design focused.",
+    "Bounceless B2B UX case study left out as it is a product UX case study not relevant to a graphic design marketing role."
+  ]
+}

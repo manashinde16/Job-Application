@@ -1,40 +1,47 @@
 {
   "headline": "Graphic Designer",
-  "tagline": "Graphic Designer with 1.5+ years of experience crafting digital and print creatives, brand identities, and marketing campaigns.",
+  "tagline": "Graphic Designer with expertise in digital and print creatives, brand systems, and marketing campaigns.",
   "skills": [
     {
-      "label": "Design Tools",
-      "items": "Figma, Illustrator, Photoshop, CorelDRAW, Framer, Webflow"
+      "label": "Design Tools & Core",
+      "items": "Illustrator, Photoshop, Figma, CorelDRAW, Print Production"
     },
     {
-      "label": "Core Competencies",
-      "items": "Branding and visual identity, typography, layout, print production, social and marketing creative, packaging"
+      "label": "Visual & Brand",
+      "items": "Typography, Color Systems, Layout, Visual Hierarchy, Branding and Visual Identity"
+    },
+    {
+      "label": "Digital & Marketing",
+      "items": "Social/Marketing Creative, Responsive Design, AI-Assisted Workflows"
     }
   ],
   "experience": [
     {
       "company": "Ascent Business Solutions",
       "title": "Graphic Designer",
-      "location": "Nagpur, India",
+      "location": "Nagpur",
       "dates": "Jul 2025 \u2013 present",
       "bullets": [
-        "Produced 100+ digital and print creatives for employee engagement, branding, recruitment, onboarding, and corporate communications.",
-        "Built reusable design templates and visual systems that cut turnaround time and repetitive work.",
-        "Designed banners, standees, certificates, ID cards, presentations, and marketing collateral.",
-        "Worked closely with HR and management stakeholders to maintain low revision cycles.",
-        "Managed print-ready files including bleed, sizing, and colour accuracy."
+        "Produced 100+ digital and print creatives for employee engagement, branding, recruitment, onboarding, and corporate communications",
+        "Built reusable design templates and visual systems that cut turnaround time and repetitive work",
+        "Designed banners, standees, certificates, ID cards, presentations, and marketing collateral",
+        "Worked collaboratively with HR and management stakeholders, maintaining low revision cycles",
+        "Managed print-ready files focusing on bleed, sizing, and colour accuracy while applying typography and colour systems",
+        "Used AI-assisted workflows (ChatGPT, Adobe Firefly) for ideation and exploration"
       ]
     },
     {
       "company": "AT Creation",
       "title": "UI/UX Designer",
-      "location": "Nagpur, India",
+      "location": "Nagpur",
       "dates": "Sep 2022 \u2013 Mar 2023",
       "bullets": [
-        "Designed logos, visual identity systems, and brand guidelines for early-stage businesses.",
-        "Created social campaigns, branding assets, and brochures for startups and SMBs.",
-        "Used Photoshop and Illustrator for product visuals and marketing assets.",
-        "Conducted usability testing, feeding findings back into user flows and interface usability."
+        "Created logos, visual identity systems, and brand guidelines for early-stage businesses",
+        "Designed social campaigns, branding assets, and brochures for startups and SMBs",
+        "Conducted usability testing and fed findings back into user flows and interface usability",
+        "Created wireframes and interactive prototypes",
+        "Worked with developers and stakeholders on design-to-development handoff",
+        "Used Photoshop and Illustrator for product visuals and marketing assets"
       ]
     }
   ],
@@ -43,14 +50,8 @@
       "name": "Social Campaign for a Fashion Brand",
       "dates": "Apr 2024",
       "bullets": [
-        "Executed an Instagram and Facebook series that achieved a 15% increase in follower engagement."
-      ]
-    },
-    {
-      "name": "Branding Kit for AT Creation Startup",
-      "dates": "Sep\u2013Oct 2023",
-      "bullets": [
-        "Developed comprehensive logo, typography, and palette assets for startup branding."
+        "Designed an Instagram and Facebook series that drove a 15% increase in follower engagement",
+        "Applied trend intelligence and visual composition to deliver attention-seeking marketing creatives"
       ]
     }
   ],
@@ -61,9 +62,9 @@
       "dates": "June 2020 \u2013 June 2024"
     }
   ],
-  "emphasis": "Led with her commercial graphic design experience at Ascent and branding background from AT Creation to match the Haus and Kinder graphic design role.",
+  "emphasis": "Led with her high-volume graphic design and visual system experience at Ascent Business Solutions, directly matching the brand and marketing creative requirements of Haus and Kinder.",
   "omitted": [
-    "AI-assisted workflows: omitted to keep the focus strictly on core graphic design deliverables.",
-    "Bounceless UX case study: omitted as this is a graphic design application where visual production takes precedence over UX."
+    "Framer, Webflow, Miro, Notion (stretch: minor tools not central to a core graphic design execution role)",
+    "Bounceless UX case study (stretch: product UX focus rather than graphic design/brand focus)"
   ]
 }
