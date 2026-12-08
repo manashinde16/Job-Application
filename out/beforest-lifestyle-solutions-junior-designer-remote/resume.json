@@ -1,0 +1,74 @@
+{
+  "headline": "Visual Designer",
+  "tagline": "Visual designer with expertise in branding systems, typography, and marketing assets across digital and print formats.",
+  "skills": [
+    {
+      "label": "Design & Visuals",
+      "items": "Branding and Visual Identity, Typography, Layout, Print Production, Social and Marketing Creative, Responsive Design, Design Systems"
+    },
+    {
+      "label": "Tools & Software",
+      "items": "Figma, Illustrator, Photoshop, CorelDRAW, Framer, Webflow, Miro, Notion"
+    },
+    {
+      "label": "AI & Workflow",
+      "items": "AI-assisted design workflows (ChatGPT, Adobe Firefly)"
+    }
+  ],
+  "experience": [
+    {
+      "company": "Ascent Business Solutions",
+      "title": "Graphic Designer",
+      "location": "Nagpur, India",
+      "dates": "Jul 2025 \u2013 present",
+      "bullets": [
+        "Produced 100+ digital and print creatives for employee engagement, branding, recruitment, onboarding, and corporate communications.",
+        "Built reusable design templates and visual systems that cut turnaround time and repetitive work.",
+        "Managed print-ready files ensuring precise bleed, sizing, and colour accuracy.",
+        "Collaborated with HR and management stakeholders, maintaining low revision cycles across projects.",
+        "Utilized AI-assisted workflows (ChatGPT, Adobe Firefly) for ideation and exploration."
+      ]
+    },
+    {
+      "company": "AT Creation",
+      "title": "UI/UX Designer",
+      "location": "Nagpur, India",
+      "dates": "Sep 2022 \u2013 Mar 2023",
+      "bullets": [
+        "Designed logos, visual identity systems, and brand guidelines for early-stage businesses.",
+        "Created social campaigns, branding assets, and brochures for startups and SMBs.",
+        "Conducted usability testing, feeding findings back into user flows and interface usability.",
+        "Developed wireframes and prototypes for product visuals and marketing assets using Photoshop and Illustrator.",
+        "Worked with developers and stakeholders on design-to-development handoff."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Branding Kit for AT Creation Startup",
+      "dates": "Sep \u2013 Oct 2023",
+      "bullets": [
+        "Developed comprehensive logo, typography, and palette guidelines establishing foundational visual identity."
+      ]
+    },
+    {
+      "name": "Social Campaign for Fashion Brand",
+      "dates": "Apr 2024",
+      "bullets": [
+        "Designed Instagram and Facebook series that achieved a 15% increase in follower engagement."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "RGCERT Chandrapur (Dr. Babasaheb Ambedkar Technological University)",
+      "detail": "B.Tech in Computer Science, CGPA 8.03",
+      "dates": "June 2020 \u2013 June 2024"
+    }
+  ],
+  "emphasis": "Led with her branding background, visual systems work, and core design tool proficiency to match Beforest's focus on brand identity interpretation and execution.",
+  "omitted": [
+    "Bounceless UX case study omitted as the role emphasizes branding and visual execution over B2B product UX.",
+    "Unspecified portfolio projects (Zest Club, Potted Paradise, etc.) omitted due to lack of documented problem statements or outcomes."
+  ]
+}
