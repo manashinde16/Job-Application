@@ -1,32 +1,25 @@
 {
   "company": "data eminence",
-  "domain": "foundit.in",
+  "domain": "freehire.me",
   "mx": true,
   "pattern": null,
   "candidates": [
     {
-      "email": "info@foundit.in",
-      "name": "",
-      "role": "role inbox",
-      "confidence": "low",
-      "basis": "published on the company's own site"
-    },
-    {
-      "email": "careers@foundit.in",
+      "email": "careers@freehire.me",
       "name": "",
       "role": "role inbox (guessed)",
       "confidence": "guess",
       "basis": "common role inbox \u2014 may bounce, and rarely reaches a designer"
     },
     {
-      "email": "hr@foundit.in",
+      "email": "hr@freehire.me",
       "name": "",
       "role": "role inbox (guessed)",
       "confidence": "guess",
       "basis": "common role inbox \u2014 may bounce, and rarely reaches a designer"
     },
     {
-      "email": "jobs@foundit.in",
+      "email": "jobs@freehire.me",
       "name": "",
       "role": "role inbox (guessed)",
       "confidence": "guess",

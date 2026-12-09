@@ -1,27 +1,27 @@
-# Outreach — Data Eminence, Web Designer
+# Outreach — data eminence, Web Designer
 
 **NOT SENT.** Read it, edit it, then send it yourself.
 
-- To: `careers@in.linkedin.com`  (guess confidence — common role inbox — may bounce, and rarely reaches a designer)
-- Role: Web Designer · India
-- Posting: https://in.linkedin.com/jobs/view/web-designer-at-data-eminence-4487377470
-- Body length: 105 words
+- To: `careers@freehire.me`  (guess confidence — common role inbox — may bounce, and rarely reaches a designer)
+- Role: Web Designer · Remote, India
+- Posting: https://freehire.me/jobs/web-designer-data-eminence-lpqyd7ib
+- Body length: 115 words
 
 ## Subject
 
-Web Designer role / Ananya Saini
+Web Designer application - Ananya Saini
 
 ## Body
 
-Hello,
+Hi,
 
-I saw your opening for a Web Designer at Data Eminence and was drawn to your focus on bridging strong visual communication with functional, responsive digital experiences.
+I saw the Web Designer opening at Data Eminence and wanted to connect, particularly given your focus on building responsive websites and structured design systems.
 
-At AT Creation, I worked directly with developers and stakeholders on design-to-development handoffs, translating wireframes and prototypes into clean interface designs while managing branding assets.
+At Ascent Business Solutions, I design digital and print collateral and build reusable visual templates that cut turnaround time. Before that, my UI/UX internship at AT Creation involved conducting usability testing and translating findings directly into interface wireframes and user flows.
 
-My Bounceless case study demonstrates this same approach to B2B UX problem solving and interface design, which you can see on my portfolio at https://ananya-portfolio-nu.vercel.app/.
+My B2B case study Bounceless demonstrates my process for creating clean verification experiences, which you can see in my portfolio at https://ananya-portfolio-nu.vercel.app/ along with my B.Tech in Computer Science that supports smooth developer handoffs.
 
-I am currently based in Nagpur and ready to relocate for this role. Could we take a brief look at one case study together next week?
+Could we take a brief look at that case study together this week?
 
 Ananya
 
@@ -33,21 +33,25 @@ https://ananya-portfolio-nu.vercel.app/
 
 **Day 4** — Hi,
 
-Checking in on my note from last week regarding the Web Designer role at Data Eminence. My experience with design-to-development handoffs and responsive layouts feels like a strong fit for your team. Would love to share my Bounceless case study if you have a few minutes.
+Following up on my note last week regarding the Web Designer role. My experience building reusable design templates at Ascent and my background in computer science for developer handoffs align well with your team's needs.
+
+I would love to share how my B2B case study Bounceless relates to your current projects if you have ten minutes this week.
 
 Ananya
 
 **Day 11** — Hi,
 
-I know your team is busy reviewing applications for the Web Designer position. I wanted to send one final brief note in case you are still looking for someone with hands-on Figma and handoff experience. If the timing isn't right, no worries at all.
+I know your team is busy shaping new website layouts and design systems at Data Eminence, so I will keep this brief.
+
+If the Web Designer position is still open, I would appreciate a quick look at my Bounceless case study. If your team is currently focused elsewhere, please let me know and I will stop following up.
 
 Ananya
 
 ## Why it opens that way
 
-I referenced Data Eminence's focus on bridging visual communication with functional web experiences.
+I referenced the Data Eminence Web Designer opening and the specific focus on responsive websites and design systems.
 
 ## Other contact options
 
-- `hr@in.linkedin.com` — role inbox (guessed) · guess
-- `jobs@in.linkedin.com` — role inbox (guessed) · guess
+- `hr@freehire.me` — role inbox (guessed) · guess
+- `jobs@freehire.me` — role inbox (guessed) · guess
