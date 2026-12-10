@@ -1,0 +1,73 @@
+{
+  "headline": "Brand Designer",
+  "tagline": "Brand and visual designer with hands-on experience building identity systems, digital creatives, and marketing collateral.",
+  "skills": [
+    {
+      "label": "Design Tools",
+      "items": "Illustrator, Photoshop, Figma, CorelDRAW, Miro, Notion"
+    },
+    {
+      "label": "Branding & Visuals",
+      "items": "Brand Identity Systems, Brand Guidelines, Typography, Color Systems, Layout, Visual Hierarchy, Print Production"
+    },
+    {
+      "label": "Creative Execution",
+      "items": "Digital & Print Creatives, Packaging (Portfolio), Social Campaigns, Marketing Collateral, AI-Assisted Workflows"
+    }
+  ],
+  "experience": [
+    {
+      "company": "Ascent Business Solutions",
+      "title": "Graphic Designer",
+      "location": "Nagpur, India",
+      "dates": "Jul 2025 \u2013 present",
+      "bullets": [
+        "Produced 100+ digital and print creatives spanning employee engagement, branding, recruitment, and corporate communications.",
+        "Built reusable design templates and visual systems that cut turnaround time and repetitive work.",
+        "Managed print-ready files focusing on bleed, sizing, and colour accuracy across banners, standees, certificates, and presentations.",
+        "Collaborated with HR and management stakeholders, maintaining low revision cycles across marketing collateral.",
+        "Applied AI-assisted workflows using ChatGPT and Adobe Firefly for ideation and visual exploration."
+      ]
+    },
+    {
+      "company": "AT Creation",
+      "title": "UI/UX & Brand Designer",
+      "location": "Nagpur, India",
+      "dates": "Sep 2022 \u2013 Mar 2023",
+      "bullets": [
+        "Designed logos, visual identity systems, and brand guidelines for early-stage businesses and startups.",
+        "Created social campaigns, branding assets, and brochures for startups and SMBs using Photoshop and Illustrator.",
+        "Conducted usability testing, feeding findings back into user flows and interface usability.",
+        "Worked with developers and stakeholders on design-to-development handoff."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Branding kit for AT Creation startup",
+      "dates": "Sep \u2013 Oct 2023",
+      "bullets": [
+        "Delivered end-to-end visual identity including logo, typography, and color palette guidelines."
+      ]
+    },
+    {
+      "name": "Social campaign for a fashion brand",
+      "dates": "Apr 2024",
+      "bullets": [
+        "Executed Instagram and Facebook series that achieved a 15% increase in follower engagement."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "RGCERT Chandrapur (Dr. Babasaheb Ambedkar Technological University)",
+      "detail": "B.Tech Computer Science, CGPA 8.03 (Systems thinking, technical feasibility, and developer handoff credibility)",
+      "dates": "June 2020 \u2013 June 2024"
+    }
+  ],
+  "emphasis": "Led with her hands-on branding and visual identity experience from Ascent and AT Creation, aligning closely with the branding-first requirements of the role while highlighting her technical background.",
+  "omitted": [
+    "Bounceless case study omitted as this role is strictly branding-focused rather than B2B UX.",
+    "Undocumented portfolio titles (Zest Club, Potted Paradise, etc.) omitted due to lack of problem statements or outcomes."
+  ]
+}
