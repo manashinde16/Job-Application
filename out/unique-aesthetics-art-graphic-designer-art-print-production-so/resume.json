@@ -1,0 +1,73 @@
+{
+  "headline": "Visual Designer",
+  "tagline": "Graphic and visual designer with expertise in print production, social media creatives, and AI-assisted workflows.",
+  "skills": [
+    {
+      "label": "Design & Visuals",
+      "items": "Adobe Photoshop, Illustrator, CorelDRAW, Figma, Typography, Colour Systems, Layout, Visual Hierarchy"
+    },
+    {
+      "label": "Print & Production",
+      "items": "Print-ready file management, Bleed, Sizing, Colour Accuracy, Large-format print preparation"
+    },
+    {
+      "label": "Digital & AI",
+      "items": "Social Media Campaigns, Marketing Creatives, Adobe Firefly, ChatGPT, Framer, Webflow"
+    }
+  ],
+  "experience": [
+    {
+      "company": "Ascent Business Solutions",
+      "title": "Graphic Designer",
+      "location": "Nagpur, India",
+      "dates": "Jul 2025 \u2013 present",
+      "bullets": [
+        "Produced 100+ digital and print creatives including marketing collateral, corporate communications, and recruitment assets.",
+        "Managed print-ready file preparation with strict attention to bleed, sizing, and colour accuracy.",
+        "Built reusable design templates and visual systems that cut turnaround time and repetitive work.",
+        "Leveraged AI-assisted workflows including ChatGPT and Adobe Firefly for ideation and exploration.",
+        "Worked closely with management stakeholders and maintain low revision cycles."
+      ]
+    },
+    {
+      "company": "AT Creation",
+      "title": "UI/UX Designer",
+      "location": "Nagpur, India",
+      "dates": "Sep 2022 \u2013 Mar 2023",
+      "bullets": [
+        "Designed logos, visual identity systems, and brand guidelines for early-stage businesses.",
+        "Created social campaigns, branding assets, and brochures for startups and SMBs.",
+        "Utilized Photoshop and Illustrator for product visuals and marketing assets.",
+        "Collaborated with developers and stakeholders on design-to-development handoff."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Social Campaign for a Fashion Brand",
+      "dates": "Apr 2024",
+      "bullets": [
+        "Designed an Instagram and Facebook series that achieved a 15% increase in follower engagement."
+      ]
+    },
+    {
+      "name": "Branding Kit for AT Creation Startup",
+      "dates": "Sep\u2013Oct 2023",
+      "bullets": [
+        "Developed a comprehensive startup branding kit including logo, typography, and colour palette."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "RGCERT Chandrapur (Dr. Babasaheb Ambedkar Technological University)",
+      "detail": "B.Tech Computer Science, CGPA 8.03",
+      "dates": "June 2020 \u2013 June 2024"
+    }
+  ],
+  "emphasis": "Led with her print production expertise, commercial social media creative outcomes, and hands-on Adobe Photoshop and AI tool experience to align directly with the Unique Aesthetics Art visual designer role.",
+  "omitted": [
+    "Bounceless UX case study left out because this role focuses heavily on print production, social media, and visual design rather than B2B UX product design.",
+    "Computer Science degree framing left out of the main experience section to keep the focus strictly on visual and print design."
+  ]
+}
