@@ -1,0 +1,70 @@
+{
+  "headline": "Graphic Designer",
+  "tagline": "Graphic designer with experience creating digital and print creatives, brand identities, and visual systems.",
+  "skills": [
+    {
+      "label": "Design & Visuals",
+      "items": "Illustrator, Photoshop, Figma, CorelDRAW, branding and visual identity, typography, layout, print production"
+    },
+    {
+      "label": "Marketing & Workflow",
+      "items": "Social and marketing creative, print-ready file management, design systems, AI-assisted workflows"
+    }
+  ],
+  "experience": [
+    {
+      "company": "Ascent Business Solutions",
+      "title": "Graphic Designer",
+      "location": "Nagpur, India",
+      "dates": "Jul 2025 \u2013 present",
+      "bullets": [
+        "Produced 100+ digital and print creatives for employee engagement, branding, recruitment, onboarding, and corporate communications.",
+        "Built reusable design templates and visual systems that cut turnaround time and repetitive work.",
+        "Designed banners, standees, certificates, ID cards, presentations, and marketing collateral.",
+        "Worked with HR and management stakeholders to maintain low revision cycles.",
+        "Handled typography, colour systems, layout, visual hierarchy, print production, and print-ready files with accurate bleed, sizing, and colour."
+      ]
+    },
+    {
+      "company": "AT Creation",
+      "title": "UI/UX Designer",
+      "location": "Nagpur, India",
+      "dates": "Sep 2022 \u2013 Mar 2023",
+      "bullets": [
+        "Designed logos, visual identity systems, and brand guidelines for early-stage businesses.",
+        "Created social campaigns, branding assets, and brochures for startups and SMBs.",
+        "Collaborated with developers and stakeholders on design-to-development handoff.",
+        "Utilized Photoshop and Illustrator for product visuals and marketing assets.",
+        "Conducted usability testing and applied findings to user flows and interface usability."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Branding kit for AT Creation startup",
+      "dates": "Sep\u2013Oct 2023",
+      "bullets": [
+        "Developed logo, typography, and palette for early-stage brand identity and marketing assets."
+      ]
+    },
+    {
+      "name": "Social campaign for a fashion brand",
+      "dates": "Apr 2024",
+      "bullets": [
+        "Created Instagram and Facebook series that achieved a 15% increase in follower engagement."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "RGCERT Chandrapur (Dr. Babasaheb Ambedkar Technological University)",
+      "detail": "B.Tech Computer Science, CGPA 8.03",
+      "dates": "June 2020 \u2013 June 2024"
+    }
+  ],
+  "emphasis": "Led with her 100+ digital and print creatives and reusable design systems built at Ascent Business Solutions to match QuickShelf's focus on brand, marketing campaigns, and visual assets.",
+  "omitted": [
+    "Bounceless UX case study \u2014 stretch, because the target role is strictly graphic design and branding focused rather than B2B UX product design.",
+    "Framer, Webflow, Miro, Notion \u2014 stretch, kept focus strictly on the core graphic design and illustration tools requested in the posting."
+  ]
+}

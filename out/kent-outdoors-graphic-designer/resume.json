@@ -1,0 +1,66 @@
+{
+  "headline": "Graphic Designer",
+  "tagline": "Graphic designer with 1.5+ years of experience executing digital, print, and brand campaigns.",
+  "skills": [
+    {
+      "label": "Design & Visuals",
+      "items": "Illustrator, Photoshop, Figma, CorelDRAW, typography, color systems, layout, visual hierarchy"
+    },
+    {
+      "label": "Production & Marketing",
+      "items": "Print production, print-ready file management, social campaigns, marketing collateral, brand guidelines"
+    }
+  ],
+  "experience": [
+    {
+      "company": "Ascent Business Solutions",
+      "title": "Graphic Designer",
+      "location": "Nagpur, India",
+      "dates": "Jul 2025 \u2013 present",
+      "bullets": [
+        "Designed 100+ digital and print creatives across employee engagement, branding, recruitment, and onboarding",
+        "Built reusable design templates and visual systems that cut turnaround time and repetitive work",
+        "Created banners, standees, certificates, ID cards, presentations, and marketing collateral",
+        "Managed print-ready files ensuring correct bleed, sizing, and color accuracy",
+        "Worked closely with stakeholders to translate requests into brand-aligned assets with low revision cycles",
+        "Used AI-assisted workflows including ChatGPT and Adobe Firefly for ideation and exploration"
+      ]
+    },
+    {
+      "company": "AT Creation",
+      "title": "UI/UX Designer",
+      "location": "Nagpur, India",
+      "dates": "Sep 2022 \u2013 Mar 2023",
+      "bullets": [
+        "Designed logos, visual identity systems, and brand guidelines for early-stage businesses",
+        "Created social campaigns, branding assets, and brochures for startups and SMBs",
+        "Used Photoshop and Illustrator for product visuals and marketing assets",
+        "Conducted usability testing and applied findings to user flows and interface usability",
+        "Collaborated with developers and stakeholders on design handoff"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Social Campaign for a Fashion Brand",
+      "dates": "Apr 2024",
+      "bullets": [
+        "Executed an Instagram and Facebook series that achieved a 15% increase in follower engagement",
+        "Developed marketing creative aligned with campaign strategy"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "RGCERT Chandrapur (Dr. Babasaheb Ambedkar Technological University)",
+      "detail": "B.Tech Computer Science, CGPA 8.03",
+      "dates": "June 2020 \u2013 June 2024"
+    }
+  ],
+  "emphasis": "Led with her commercial graphic design experience at Ascent and brand asset execution to match the visual and marketing focus of Kent Outdoors.",
+  "omitted": [
+    "Framer, Webflow, Miro, Notion (working skills not required for this graphic design role)",
+    "Bounceless UX case study (omitted as this is a graphic design, not product design, application)",
+    "AT Creation startup branding kit and 7 undocumented portfolio projects (omitted for space and relevance)"
+  ]
+}
