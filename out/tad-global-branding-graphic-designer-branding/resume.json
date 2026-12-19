@@ -1,0 +1,74 @@
+{
+  "headline": "Graphic Designer",
+  "tagline": "Graphic designer with commercial experience in digital marketing creatives, brand identity, and visual systems.",
+  "skills": [
+    {
+      "label": "Design & Visuals",
+      "items": "Adobe Photoshop, Illustrator, CorelDRAW, Figma, Typography, Colour Theory, Layout, Visual Identity, Print Production"
+    },
+    {
+      "label": "Digital & Marketing",
+      "items": "Social Media Creatives, Marketing Collateral, Promotional Materials, Digital Campaigns, Brand Consistency"
+    },
+    {
+      "label": "Tools & Methods",
+      "items": "AI-assisted workflows (ChatGPT, Adobe Firefly), Wireframing, Prototyping"
+    }
+  ],
+  "experience": [
+    {
+      "company": "Ascent Business Solutions, Nagpur",
+      "title": "Graphic Designer",
+      "location": "Nagpur, India",
+      "dates": "Jul 2025 \u2013 present",
+      "bullets": [
+        "Designed 100+ digital and print creatives including employee engagement, branding, recruitment, and onboarding materials.",
+        "Built reusable design templates and visual systems that cut turnaround time and repetitive work.",
+        "Produced banners, standees, certificates, ID cards, presentations, and marketing collateral.",
+        "Collaborated with HR and management stakeholders to maintain low revision cycles.",
+        "Managed print-ready files focusing on bleed, sizing, colour accuracy, typography, and visual hierarchy.",
+        "Utilised AI-assisted workflows (ChatGPT, Adobe Firefly) for ideation and exploration."
+      ]
+    },
+    {
+      "company": "AT Creation, Nagpur",
+      "title": "UI/UX Designer",
+      "location": "Nagpur, India",
+      "dates": "Sep 2022 \u2013 Mar 2023",
+      "bullets": [
+        "Designed logos, visual identity systems, and brand guidelines for early-stage businesses.",
+        "Created social campaigns, branding assets, and brochures for startups and SMBs.",
+        "Conducted usability testing, feeding findings back into user flows and interface usability.",
+        "Produced wireframes and prototypes using Photoshop and Illustrator for product visuals and marketing assets.",
+        "Worked with developers and stakeholders on design-to-development handoff."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Branding Kit for AT Creation Startup",
+      "dates": "Sep\u2013Oct 2023",
+      "bullets": [
+        "Developed comprehensive logo, typography, and palette guidelines for a startup brand."
+      ]
+    },
+    {
+      "name": "Fashion Brand Social Campaign",
+      "dates": "Apr 2024",
+      "bullets": [
+        "Executed an Instagram and Facebook series that achieved a 15% increase in follower engagement."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "RGCERT Chandrapur (Dr. Babasaheb Ambedkar Technological University)",
+      "detail": "B.Tech Computer Science, CGPA 8.03",
+      "dates": "June 2020 \u2013 June 2024"
+    }
+  ],
+  "emphasis": "Led with her commercial graphic design experience at Ascent Business Solutions, highlighting her volume of marketing deliverables, brand consistency work, and AI tool usage to match the branding and digital marketing requirements of the posting.",
+  "omitted": [
+    "Bounceless UX case study omitted as the role is focused purely on graphic and brand design rather than product UX."
+  ]
+}
