@@ -1,0 +1,74 @@
+{
+  "headline": "Product Designer",
+  "tagline": "UI/UX and Product Designer with B2B SaaS case study experience and a Computer Science foundation.",
+  "skills": [
+    {
+      "label": "Product Design & UX",
+      "items": "Figma, Wireframing, Prototyping, User Flows, Usability Testing, Design Systems, Responsive Design, Information Architecture"
+    },
+    {
+      "label": "Visual & Brand Design",
+      "items": "Illustrator, Photoshop, CorelDRAW, Typography, Layout, Print Production, Branding and Visual Identity"
+    },
+    {
+      "label": "Tools & Methods",
+      "items": "Framer, Webflow, Miro, Notion, AI-Assisted Workflows (ChatGPT, Adobe Firefly)"
+    }
+  ],
+  "experience": [
+    {
+      "company": "Ascent Business Solutions",
+      "title": "Graphic Designer",
+      "location": "Nagpur",
+      "dates": "Jul 2025 \u2013 present",
+      "bullets": [
+        "Built reusable design templates and visual systems that cut turnaround time and repetitive work.",
+        "Produced 100+ digital and print creatives for employee engagement, branding, recruitment, onboarding, and corporate communications.",
+        "Managed print-ready file management including bleed, sizing, and colour accuracy.",
+        "Worked with HR and management stakeholders across low revision cycles.",
+        "Applied typography, colour systems, layout, and visual hierarchy across marketing collateral."
+      ]
+    },
+    {
+      "company": "AT Creation",
+      "title": "UI/UX Designer",
+      "location": "Nagpur",
+      "dates": "Sep 2022 \u2013 Mar 2023",
+      "bullets": [
+        "Conducted usability testing, feeding findings back into user flows and interface usability.",
+        "Created wireframes and interactive prototypes for early-stage client projects.",
+        "Worked with developers and stakeholders on design-to-development handoff.",
+        "Designed logos, visual identity systems, and brand guidelines for early-stage businesses.",
+        "Delivered social campaigns, branding assets, and brochures for startups and SMBs."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Bounceless",
+      "dates": "2024",
+      "bullets": [
+        "Designed a B2B UX case study focused on a cleaner verification experience for teams depending on accurate email lists."
+      ]
+    },
+    {
+      "name": "Fashion Brand Social Campaign",
+      "dates": "Apr 2024",
+      "bullets": [
+        "Executed an Instagram and Facebook series that generated a 15% increase in follower engagement."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "RGCERT Chandrapur (Dr. Babasaheb Ambedkar Technological University)",
+      "detail": "B.Tech Computer Science, CGPA 8.03",
+      "dates": "June 2020 \u2013 June 2024"
+    }
+  ],
+  "emphasis": "Led with product thinking from the Bounceless case study, usability testing, and system-building experience from Ascent, while highlighting the CS degree for developer handoff credibility.",
+  "omitted": [
+    "Duplicate banner/standee bullet omitted from AT Creation to prevent repetition across roles.",
+    "Claude usage and specific advanced prototyping tools (Principle, Rive, Lottie) omitted as a stretch since only ChatGPT, Adobe Firefly, and Figma are verified in the profile."
+  ]
+}
