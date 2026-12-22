@@ -1,0 +1,74 @@
+{
+  "headline": "Graphic Designer",
+  "tagline": "Graphic Designer with experience delivering 100+ digital creatives and social campaigns driving 15% engagement.",
+  "skills": [
+    {
+      "label": "Design Tools",
+      "items": "Photoshop, Illustrator, CorelDRAW, Figma, Canva"
+    },
+    {
+      "label": "Core Skills",
+      "items": "Typography, colour systems, layout, visual hierarchy, brand consistency, print production"
+    },
+    {
+      "label": "Workflow",
+      "items": "AI-assisted design workflows, print-ready file management, stakeholder collaboration"
+    }
+  ],
+  "experience": [
+    {
+      "company": "Ascent Business Solutions",
+      "title": "Graphic Designer",
+      "location": "Nagpur, India",
+      "dates": "Jul 2025 \u2013 present",
+      "bullets": [
+        "Produced 100+ digital and print creatives including employee engagement, branding, and recruitment materials.",
+        "Built reusable design templates and visual systems that cut turnaround time and repetitive work.",
+        "Managed print-ready file preparation including bleed, sizing, and colour accuracy.",
+        "Collaborated with HR and management stakeholders through low revision cycles.",
+        "Leveraged AI-assisted workflows (ChatGPT, Adobe Firefly) for ideation and exploration."
+      ]
+    },
+    {
+      "company": "AT Creation",
+      "title": "UI/UX Designer",
+      "location": "Nagpur, India",
+      "dates": "Sep 2022 \u2013 Mar 2023",
+      "bullets": [
+        "Designed logos, visual identity systems, and brand guidelines for early-stage businesses.",
+        "Created social campaigns, branding assets, and brochures for startups and SMBs.",
+        "Used Photoshop and Illustrator to build product visuals and marketing assets.",
+        "Conducted usability testing and applied findings to user flows and interface usability.",
+        "Worked with developers and stakeholders on design-to-development handoff."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Social Campaign for a Fashion Brand",
+      "dates": "Apr 2024",
+      "bullets": [
+        "Executed an Instagram and Facebook series that achieved a 15% increase in follower engagement."
+      ]
+    },
+    {
+      "name": "AT Creation Startup Branding Kit",
+      "dates": "Sep\u2013Oct 2023",
+      "bullets": [
+        "Developed comprehensive logo, typography, and color palette systems for startup branding."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "RGCERT Chandrapur (Dr. Babasaheb Ambedkar Technological University)",
+      "detail": "B.Tech Computer Science, CGPA 8.03",
+      "dates": "June 2020 \u2013 June 2024"
+    }
+  ],
+  "emphasis": "Led with Ascent Business Solutions graphic design work, 100+ digital creatives, and the fashion brand social campaign metrics to directly match Hiraya Digital's focus on social media content.",
+  "omitted": [
+    "Framer, Webflow, Miro, Notion under skills (left out to keep the focus strictly on graphic design tools requested by the posting)",
+    "Bounceless UX case study (left out because the target role is strictly graphic design focused on social media rather than B2B UX product design)"
+  ]
+}
