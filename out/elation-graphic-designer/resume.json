@@ -1,0 +1,68 @@
+{
+  "headline": "Visual Designer",
+  "tagline": "Visual designer specialising in high-impact social creatives, marketing collateral, and scalable brand systems.",
+  "skills": [
+    {
+      "label": "Design & Visuals",
+      "items": "Figma, Adobe Illustrator, Adobe Photoshop, CorelDRAW, Typography, Layout, Visual Hierarchy, Print Production"
+    },
+    {
+      "label": "Campaigns & Systems",
+      "items": "Social Media Creatives, Brand Guidelines, Design Systems, Reusable Templates, Responsive Design"
+    }
+  ],
+  "experience": [
+    {
+      "company": "Ascent Business Solutions",
+      "title": "Graphic Designer",
+      "location": "Nagpur, India",
+      "dates": "Jul 2025 \u2013 present",
+      "bullets": [
+        "Designed 100+ digital and print creatives for employee engagement, branding, recruitment, onboarding, and corporate communications.",
+        "Built reusable design templates and visual systems that cut turnaround time and repetitive work.",
+        "Managed print-ready files ensuring precise bleed, sizing, and colour accuracy across marketing collateral.",
+        "Collaborated with HR and management stakeholders to maintain low revision cycles on presentations, banners, and standees."
+      ]
+    },
+    {
+      "company": "AT Creation",
+      "title": "UI/UX Designer",
+      "location": "Nagpur, India",
+      "dates": "Sep 2022 \u2013 Mar 2023",
+      "bullets": [
+        "Crafted logos, visual identity systems, and comprehensive brand guidelines for early-stage businesses.",
+        "Designed social campaigns, branding assets, and brochures tailored for startups and SMBs.",
+        "Utilized Photoshop and Illustrator to create product visuals and marketing assets.",
+        "Worked alongside developers and stakeholders to ensure smooth design-to-development handoffs."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Fashion Brand Social Campaign",
+      "dates": "Apr 2024",
+      "bullets": [
+        "Executed an Instagram and Facebook series that achieved a 15% increase in follower engagement."
+      ]
+    },
+    {
+      "name": "AT Creation Branding Kit",
+      "dates": "Sep \u2013 Oct 2023",
+      "bullets": [
+        "Developed a complete startup branding kit including logo, typography, and color palette."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "RGCERT Chandrapur (Dr. Babasaheb Ambedkar Technological University)",
+      "detail": "B.Tech in Computer Science, CGPA 8.03",
+      "dates": "June 2020 \u2013 June 2024"
+    }
+  ],
+  "emphasis": "Led with Ascent Business Solutions and social campaign metrics to directly target Elation's focus on high-performing ad creatives and brand consistency.",
+  "omitted": [
+    "Bounceless UX case study omitted as the target role is strictly Visual / Ad Design rather than B2B UX product design.",
+    "AI-assisted workflow mentions omitted to keep the focus strictly on core design execution and portfolio outcomes."
+  ]
+}

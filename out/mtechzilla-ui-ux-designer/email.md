@@ -3,25 +3,25 @@
 **NOT SENT.** Read it, edit it, then send it yourself.
 
 - To: `careers@in.linkedin.com`  (guess confidence — common role inbox — may bounce, and rarely reaches a designer)
-- Role: UI/UX Designer · Pune Division, Maharashtra, India
-- Posting: https://in.linkedin.com/jobs/view/ui-ux-designer-at-mtechzilla-4492145494
-- Body length: 118 words
+- Role: UI/UX Designer · Pune District, Maharashtra, India
+- Posting: https://in.linkedin.com/jobs/view/ui-ux-designer-at-mtechzilla-4504453695
+- Body length: 115 words
 
 ## Subject
 
-UI/UX & Marketing Design - Ananya Saini
+Junior UI/UX Designer role
 
 ## Body
 
-Hi,
+Hello,
 
-I saw MTechZilla's opening for a UI/UX Designer, and your focus on high-volume marketing creatives alongside product interface work directly matches my background across agency and corporate settings.
+I saw your opening for a junior UI/UX designer and noticed you need someone who can handle high-volume marketing creatives alongside Figma interface work.
 
-At Ascent Business Solutions, I produce over 100 digital and print creatives while building reusable templates that cut turnaround time, complementing my earlier UI/UX work conducting usability testing at AT Creation.
+In my current role at Ascent Business Solutions, I have produced over 100 digital and print creatives while building reusable templates that cut turnaround time. Before that, I worked on wireframing, prototyping, and usability testing during my time at AT Creation.
 
-My Bounceless case study demonstrates my B2B UX process and wireframing work, which you can review in my portfolio at https://ananya-portfolio-nu.vercel.app/.
+You can see my structured problem-solving in my Bounceless case study, which demonstrates a cleaner verification experience for teams at https://ananya-portfolio-nu.vercel.app/.
 
-I am currently based in Nagpur and ready to relocate to Pune for this role. Could we set up a brief call this week to discuss how I can support your design system and marketing output?
+I am currently based in Nagpur and ready to relocate to Pune for this role. Would you be open to a quick look at that case study?
 
 Ananya
 
@@ -33,19 +33,19 @@ https://ananya-portfolio-nu.vercel.app/
 
 **Day 4** — Hi,
 
-Following up on my note from last week regarding the UI/UX Designer role. I wanted to share that my experience building reusable design systems at Ascent helps me keep output consistent at high volume. I would welcome a brief conversation if you have ten minutes this week.
+Checking in on my note from last week regarding the UI/UX designer role. I would love to share how my experience balancing high-volume marketing assets and Figma execution could support MTechZilla's brand and product work. Let me know if you have time for a brief chat.
 
 Ananya
 
-**Day 11** — Hi,
+**Day 11** — Hello,
 
-I know your team is busy reviewing applications for the UI/UX position. I am still very interested in contributing to MTechZilla's marketing and product design work, and I am ready to relocate to Pune whenever needed. If the role has been filled, no worries at all.
+I know you are busy evaluating applicants for the UI/UX designer position. I wanted to send a final note in case you need someone ready to jump into marketing creatives and Figma design systems right away. If the timing is not right, I completely understand.
 
 Ananya
 
 ## Why it opens that way
 
-I opened by connecting their specific need for high-volume marketing creatives and product UI work to my hands-on experience across both areas.
+Opened by noting their specific need for high-volume marketing creatives combined with Figma interface work.
 
 ## Other contact options
 
