@@ -4,24 +4,24 @@
 
 - To: `careers@freehire.me`  (guess confidence — common role inbox — may bounce, and rarely reaches a designer)
 - Role: Graphic Designer · Remote, India
-- Posting: https://freehire.me/jobs/graphic-designer-data-eminence-7jgh37kr
-- Body length: 104 words
+- Posting: https://freehire.me/jobs/graphic-designer-data-eminence-csgcsm53
+- Body length: 120 words
 
 ## Subject
 
-Graphic Designer application - Ananya Saini
+Graphic Designer role at Data Eminence
 
 ## Body
 
-Hi,
+Hello,
 
-I saw the Graphic Designer opening at Data Eminence and am drawn to the opportunity to build engaging digital campaigns and maintain consistent brand identities.
+I saw the open Graphic Designer position at Data Eminence and your focus on creating engaging social media graphics, marketing materials, and digital campaigns caught my eye.
 
-At Ascent Business Solutions, I have designed over 100 digital and print creatives including corporate communications, marketing collateral, and presentations. I also built reusable design templates that cut turnaround time for recurring projects.
+At Ascent Business Solutions, I have produced over 100 digital and print creatives, including corporate presentations, branding assets, and promotional banners. I also built reusable design templates and visual systems that cut turnaround time, working closely with management and HR stakeholders.
 
-My social campaign for a fashion brand, which drove a 15% increase in follower engagement, is showcased on my portfolio at https://ananya-portfolio-nu.vercel.app/ along with my broader branding and visual identity work.
+My social campaign for a fashion brand demonstrates my capability to drive a 15% increase in follower engagement, which you can review in my portfolio at https://ananya-portfolio-nu.vercel.app/.
 
-Could we take a quick look at that fashion campaign together this week?
+Would you be open to a quick look at that project or a brief chat about how I can support your remote team?
 
 Ananya
 
@@ -33,23 +33,19 @@ https://ananya-portfolio-nu.vercel.app/
 
 **Day 4** — Hi,
 
-Just bumping my note from earlier this week. I would love to share how my template systems and digital campaign experience at Ascent Business Solutions could support Data Eminence.
-
-Would a brief 15-minute chat work next Tuesday?
+I am following up on my note from last week regarding the Graphic Designer role. I would love for you to take a brief look at my fashion brand social campaign in my portfolio when you have a spare moment.
 
 Ananya
 
-**Day 11** — Hi,
+**Day 11** — Hello,
 
-I know your team is busy, so this will be my final note. If the Graphic Designer role is still open, my portfolio remains at https://ananya-portfolio-nu.vercel.app/
-
-Wishing Data Eminence a strong quarter ahead.
+I know your inbox is busy. I am dropping one final note regarding the Graphic Designer position. If the timing is not right, I completely understand and wish you the best with the hire.
 
 Ananya
 
 ## Why it opens that way
 
-Mentioned the exact role and desire to build engaging campaigns for Data Eminence.
+I opened by connecting your focus on social media assets and digital campaigns directly to my marketing and branding work at Ascent Business Solutions.
 
 ## Other contact options
 

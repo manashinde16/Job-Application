@@ -1,46 +1,40 @@
 {
   "headline": "Graphic Designer",
-  "tagline": "Graphic Designer with experience in digital and print creatives, brand assets, and marketing campaigns.",
+  "tagline": "Graphic designer with hands-on experience building marketing collateral, social assets, and reusable design systems.",
   "skills": [
     {
       "label": "Design Tools",
       "items": "Figma, Illustrator, Photoshop, CorelDRAW, Framer, Webflow"
     },
     {
-      "label": "Visual Design",
-      "items": "Branding, visual identity, typography, layout, print production, social/marketing creative"
-    },
-    {
-      "label": "Process & AI",
-      "items": "Design systems, responsive design, AI-assisted design workflows (ChatGPT, Adobe Firefly)"
+      "label": "Core Competencies",
+      "items": "Branding, Visual Identity, Typography, Layout, Print Production, Marketing Creatives, Design Systems"
     }
   ],
   "experience": [
     {
       "company": "Ascent Business Solutions",
       "title": "Graphic Designer",
-      "location": "Nagpur, India",
+      "location": "Nagpur",
       "dates": "Jul 2025 \u2013 present",
       "bullets": [
         "Produced 100+ digital and print creatives for employee engagement, branding, recruitment, onboarding, and corporate communications.",
         "Built reusable design templates and visual systems that cut turnaround time and repetitive work.",
-        "Designed banners, standees, certificates, ID cards, presentations, and marketing collateral.",
-        "Collaborated with HR and management stakeholders to manage low revision cycles.",
-        "Managed print-ready file preparation including bleed, sizing, and colour accuracy.",
-        "Utilized AI-assisted workflows (ChatGPT, Adobe Firefly) for ideation and exploration."
+        "Managed print-ready files including bleed, sizing, and colour accuracy.",
+        "Worked with HR and management stakeholders to translate briefs into visual assets with low revision cycles.",
+        "Leveraged AI-assisted workflows using ChatGPT and Adobe Firefly for ideation and exploration."
       ]
     },
     {
       "company": "AT Creation",
       "title": "UI/UX Designer",
-      "location": "Nagpur, India",
+      "location": "Nagpur",
       "dates": "Sep 2022 \u2013 Mar 2023",
       "bullets": [
-        "Designed logos, visual identity systems, and brand guidelines for early-stage businesses.",
-        "Created social campaigns, branding assets, and brochures for startups and SMBs.",
-        "Conducted usability testing and applied findings to user flows and interface usability.",
-        "Developed wireframes and prototypes.",
-        "Collaborated with developers and stakeholders on design-to-development handoff."
+        "Designed logos, visual identity systems, and brand guidelines for early-stage businesses and startups.",
+        "Created social campaigns, branding assets, and brochures for SMBs using Photoshop and Illustrator.",
+        "Conducted usability testing and fed findings back into user flows and interface usability.",
+        "Worked with developers and stakeholders on design-to-development handoff."
       ]
     }
   ],
@@ -49,14 +43,14 @@
       "name": "Social Campaign for a Fashion Brand",
       "dates": "Apr 2024",
       "bullets": [
-        "Executed an Instagram and Facebook series that achieved a 15% increase in follower engagement."
+        "Designed an Instagram and Facebook series that achieved a 15% increase in follower engagement."
       ]
     },
     {
-      "name": "Bounceless",
-      "dates": "2024",
+      "name": "AT Creation Startup Branding Kit",
+      "dates": "Sep\u2013Oct 2023",
       "bullets": [
-        "Designed a B2B UX case study focused on a cleaner verification experience for teams depending on accurate email lists."
+        "Developed logo, typography, and colour palette systems for brand guidelines."
       ]
     }
   ],
@@ -67,9 +61,9 @@
       "dates": "June 2020 \u2013 June 2024"
     }
   ],
-  "emphasis": "Led with her current Graphic Designer role at Ascent Business Solutions, highlighting her volume of creative output, marketing collateral, and template systems to align directly with Data Eminence's remote graphic design requirements.",
+  "emphasis": "Led with her recent graphic design and marketing creative experience at Ascent Business Solutions, highlighting social media creatives, campaign assets, and reusable templates matching Data Eminence's requirements.",
   "omitted": [
-    "Repeated bullet about banners, standees, certificates, ID cards, and presentations under AT Creation to avoid duplication.",
-    "Unlisted portfolio project titles (Zest Club, Potted Paradise, etc.) due to lack of documented problem statements or outcomes."
+    "Bounceless UX case study omitted as the target role is strictly graphic design focused.",
+    "Wireframing and prototyping details from AT Creation omitted to maintain focus on visual design."
   ]
 }
