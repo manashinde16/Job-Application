@@ -1,0 +1,70 @@
+{
+  "headline": "Graphic Designer",
+  "tagline": "Graphic designer with 1.5+ years of experience delivering 100+ digital and print creatives and high-engagement social campaigns.",
+  "skills": [
+    {
+      "label": "Design Tools",
+      "items": "Adobe Photoshop, Illustrator, Figma, CorelDRAW, Canva"
+    },
+    {
+      "label": "Core Competencies",
+      "items": "Social Media Design, Typography, Layouts, Visual Composition, Print Production, Branding"
+    }
+  ],
+  "experience": [
+    {
+      "company": "Ascent Business Solutions, Nagpur",
+      "title": "Graphic Designer",
+      "location": "Nagpur, Maharashtra",
+      "dates": "Jul 2025 \u2013 present",
+      "bullets": [
+        "Produced 100+ digital and print creatives for employee engagement, branding, recruitment, onboarding, and corporate communications.",
+        "Built reusable design templates and visual systems that cut turnaround time and repetitive work.",
+        "Designed marketing collateral including banners, standees, certificates, ID cards, and presentations.",
+        "Worked directly with HR and management stakeholders, maintaining low revision cycles across print and digital outputs.",
+        "Managed print-ready file preparation with attention to bleed, sizing, and colour accuracy.",
+        "Applied AI-assisted workflows using ChatGPT and Adobe Firefly for ideation and visual exploration."
+      ]
+    },
+    {
+      "company": "AT Creation, Nagpur",
+      "title": "UI/UX Designer",
+      "location": "Nagpur, Maharashtra",
+      "dates": "Sep 2022 \u2013 Mar 2023",
+      "bullets": [
+        "Designed logos, visual identity systems, and brand guidelines for early-stage businesses.",
+        "Created social campaigns, branding assets, and brochures for startups and SMBs.",
+        "Collaborated with developers and stakeholders on design-to-development handoff using Photoshop and Illustrator.",
+        "Conducted usability testing and fed findings back into user flows and interface usability."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Social Campaign for a Fashion Brand",
+      "dates": "Apr 2024",
+      "bullets": [
+        "Executed an Instagram and Facebook series that drove a 15% increase in follower engagement."
+      ]
+    },
+    {
+      "name": "AT Creation Startup Branding Kit",
+      "dates": "Sep\u2013Oct 2023",
+      "bullets": [
+        "Developed comprehensive brand identity assets including logo, typography, and color palette."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "RGCERT Chandrapur (Dr. Babasaheb Ambedkar Technological University)",
+      "detail": "B.Tech Computer Science, CGPA 8.03",
+      "dates": "June 2020 \u2013 June 2024"
+    }
+  ],
+  "emphasis": "Led with her recent graphic design volume at Ascent Business Solutions and her measurable social campaign success to match CustomFurnish's focus on social media creatives, ad banners, and visual composition.",
+  "omitted": [
+    "Framer, Webflow, Miro, Notion, wireframing, and prototyping (stretch for a purely graphic design role, reserved for UI/UX roles)",
+    "Bounceless B2B UX case study (omitted as this is a graphic design posting focused on social media and marketing creatives)"
+  ]
+}
