@@ -1,0 +1,75 @@
+{
+  "headline": "Visual Designer",
+  "tagline": "Visual designer with expertise in digital and print collateral, brand systems, and engaging social campaigns.",
+  "skills": [
+    {
+      "label": "Design Tools",
+      "items": "Figma, Illustrator, Photoshop, CorelDRAW, Framer, Webflow"
+    },
+    {
+      "label": "Visual & Print Design",
+      "items": "Branding, typography, layout, print production, social/marketing creatives, design systems"
+    },
+    {
+      "label": "UX & Research",
+      "items": "Wireframing, prototyping, user flows, usability testing, Miro, Notion"
+    }
+  ],
+  "experience": [
+    {
+      "company": "Ascent Business Solutions",
+      "title": "Graphic Designer",
+      "location": "Nagpur, India",
+      "dates": "Jul 2025 \u2013 present",
+      "bullets": [
+        "Produced 100+ digital and print creatives for employee engagement, branding, recruitment, and corporate communications.",
+        "Built reusable design templates and visual systems that cut turnaround time and repetitive work.",
+        "Designed banners, standees, certificates, ID cards, presentations, and marketing collateral.",
+        "Collaborated with HR and management stakeholders to maintain low revision cycles.",
+        "Managed print-ready files focusing on bleed, sizing, and colour accuracy.",
+        "Utilized AI-assisted workflows (ChatGPT, Adobe Firefly) for ideation and exploration."
+      ]
+    },
+    {
+      "company": "AT Creation",
+      "title": "UI/UX Designer",
+      "location": "Nagpur, India",
+      "dates": "Sep 2022 \u2013 Mar 2023",
+      "bullets": [
+        "Designed logos, visual identity systems, and brand guidelines for early-stage businesses.",
+        "Created social campaigns, branding assets, and brochures for startups and SMBs.",
+        "Conducted usability testing and fed findings back into user flows and interface usability.",
+        "Worked with developers and stakeholders on design-to-development handoff.",
+        "Developed product visuals and marketing assets using Photoshop and Illustrator."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Social Campaign for a Fashion Brand",
+      "dates": "Apr 2024",
+      "bullets": [
+        "Created an Instagram and Facebook series that generated a 15% increase in follower engagement."
+      ]
+    },
+    {
+      "name": "Bounceless",
+      "dates": "2024",
+      "bullets": [
+        "Developed a B2B UX case study focused on creating a cleaner verification experience for teams depending on accurate email lists."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "RGCERT Chandrapur (Dr. Babasaheb Ambedkar Technological University)",
+      "detail": "B.Tech Computer Science, CGPA 8.03 (Asset for technical feasibility and systems thinking)",
+      "dates": "June 2020 \u2013 June 2024"
+    }
+  ],
+  "emphasis": "Led with Ascent's 100+ digital and print creatives and the fashion brand social campaign to align directly with the graphic design, social media, and campaign requirements of the Sattva India internship.",
+  "omitted": [
+    "Unverified portfolio project titles (Zest Club, Potted Paradise, etc.) left out due to lack of documented problem statements.",
+    "Detailed AI tooling breakdown beyond one line, as experience is focused on foundational design outcomes."
+  ]
+}

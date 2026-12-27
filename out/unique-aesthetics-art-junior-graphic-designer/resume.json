@@ -1,0 +1,75 @@
+{
+  "headline": "Junior Graphic Designer",
+  "tagline": "Junior designer with print production expertise, Photoshop proficiency, and a strong eye for visual composition.",
+  "skills": [
+    {
+      "label": "Design & Production",
+      "items": "Photoshop, Illustrator, Print Production, Colour Correction, Layout, Typography, Visual Hierarchy"
+    },
+    {
+      "label": "Digital & Marketing",
+      "items": "Social Media Creatives, Ad Creatives, Branding and Visual Identity, Figma"
+    },
+    {
+      "label": "Workflows",
+      "items": "AI-Assisted Design (ChatGPT, Adobe Firefly), File Management, Print-Ready Exports"
+    }
+  ],
+  "experience": [
+    {
+      "company": "Ascent Business Solutions",
+      "title": "Graphic Designer",
+      "location": "Nagpur, India",
+      "dates": "Jul 2025 \u2013 present",
+      "bullets": [
+        "Produced 100+ digital and print creatives including marketing collateral, employee engagement, and brand assets.",
+        "Managed print-ready file preparation with focus on bleed, sizing, and colour accuracy.",
+        "Built reusable design templates and visual systems that cut turnaround time and repetitive work.",
+        "Created social campaign assets and marketing materials for external clients, including a fashion brand series achieving a 15% increase in follower engagement.",
+        "Utilized AI-assisted workflows (ChatGPT, Adobe Firefly) for ideation and exploration.",
+        "Worked with HR and management stakeholders to deliver projects across low revision cycles."
+      ]
+    },
+    {
+      "company": "AT Creation",
+      "title": "UI/UX Designer",
+      "location": "Nagpur, India",
+      "dates": "Sep 2022 \u2013 Mar 2023",
+      "bullets": [
+        "Designed logos, visual identity systems, and brand guidelines for early-stage businesses.",
+        "Created social campaigns, branding assets, and brochures for startups and SMBs.",
+        "Used Photoshop and Illustrator for product visuals and marketing assets.",
+        "Conducted usability testing and applied findings to user flows and interface usability."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Social Campaign for Fashion Brand",
+      "dates": "Apr 2024",
+      "bullets": [
+        "Designed an Instagram and Facebook series that generated a 15% increase in follower engagement."
+      ]
+    },
+    {
+      "name": "Branding Kit for Startup",
+      "dates": "Sep\u2013Oct 2023",
+      "bullets": [
+        "Developed logo, typography, and colour palette systems for AT Creation startup."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "RGCERT Chandrapur (Dr. Babasaheb Ambedkar Technological University)",
+      "detail": "B.Tech Computer Science, CGPA 8.03",
+      "dates": "June 2020 \u2013 June 2024"
+    }
+  ],
+  "emphasis": "Led with print production, Photoshop skills, and commercial design experience from Ascent to align with Unique Aesthetics Art's focus on wall art production and ad creatives.",
+  "omitted": [
+    "Framer, Webflow, Miro, Notion (stretch: not relevant to this fine art print design role)",
+    "Bounceless B2B UX case study (stretch: UX-focused project not applicable to a graphic designer role emphasizing print and fine art)",
+    "Banners, standees, certificates, ID cards, presentations bullet from AT Creation (omitted to avoid duplicate bullets across roles)"
+  ]
+}
