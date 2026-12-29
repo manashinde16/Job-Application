@@ -1,0 +1,69 @@
+{
+  "headline": "Graphic Designer",
+  "tagline": "Graphic designer with 100+ digital and print creatives and brand campaign experience in Nagpur.",
+  "skills": [
+    {
+      "label": "Design & Visuals",
+      "items": "Figma, Adobe Illustrator, Adobe Photoshop, CorelDRAW, branding and visual identity, typography, layout, print production"
+    },
+    {
+      "label": "Digital Marketing",
+      "items": "social/marketing creative, content ideation, visual systems, AI-assisted workflows"
+    }
+  ],
+  "experience": [
+    {
+      "company": "Ascent Business Solutions",
+      "title": "Graphic Designer",
+      "location": "Nagpur, Maharashtra",
+      "dates": "Jul 2025 \u2013 present",
+      "bullets": [
+        "Produced 100+ digital and print creatives spanning employee engagement, branding, recruitment, onboarding, and corporate communications.",
+        "Built reusable design templates and visual systems that cut turnaround time and repetitive work.",
+        "Designed banners, standees, certificates, ID cards, presentations, and marketing collateral with low revision cycles working with HR and management.",
+        "Managed print-ready files focusing on bleed, sizing, colour accuracy, typography, colour systems, layout, and visual hierarchy.",
+        "Utilised AI-assisted workflows including ChatGPT and Adobe Firefly for ideation and exploration."
+      ]
+    },
+    {
+      "company": "AT Creation",
+      "title": "UI/UX Designer",
+      "location": "Nagpur, Maharashtra",
+      "dates": "Sep 2022 \u2013 Mar 2023",
+      "bullets": [
+        "Designed logos, visual identity systems, and brand guidelines for early-stage businesses.",
+        "Created social campaigns, branding assets, and brochures for startups and SMBs.",
+        "Collaborated with developers and stakeholders on design-to-development handoff.",
+        "Used Photoshop and Illustrator for product visuals and marketing assets."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Social campaign for a fashion brand",
+      "dates": "Apr 2024",
+      "bullets": [
+        "Delivered an Instagram and Facebook series that achieved a 15% increase in follower engagement."
+      ]
+    },
+    {
+      "name": "Branding kit for AT Creation startup",
+      "dates": "Sep\u2013Oct 2023",
+      "bullets": [
+        "Developed logo, typography, and color palette for internal startup branding."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "RGCERT Chandrapur (Dr. Babasaheb Ambedkar Technological University)",
+      "detail": "B.Tech Computer Science, CGPA 8.03",
+      "dates": "June 2020 \u2013 June 2024"
+    }
+  ],
+  "emphasis": "Led with her current graphic design experience at Ascent Business Solutions, highlighting her 100+ digital and print creatives, visual systems, and marketing collateral production tailored to the Novexa Insurance visual designer role.",
+  "omitted": [
+    "Video editing, Instagram Reels, YouTube Shorts, YouTube thumbnails, meme knowledge, and specific social media trend adaptation (omitted as a stretch because her verified profile features static social campaigns, print materials, and branding rather than video editing or meme creation).",
+    "Framer, Webflow, Miro, Notion, wireframing, prototyping, usability testing (omitted as they are UX skills less relevant to this graphic design and social media marketing role)."
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "headline": "UI/UX Designer",
+  "tagline": "UI/UX designer with a Computer Science background and B2B case study experience in wireframing, prototyping, and usability testing.",
+  "skills": [
+    {
+      "label": "UX & Product",
+      "items": "Wireframing, prototyping, user flows, usability testing, design systems, responsive design"
+    },
+    {
+      "label": "Tools",
+      "items": "Figma, Illustrator, Photoshop, Framer, Webflow, Miro, Notion"
+    },
+    {
+      "label": "Visual & Brand",
+      "items": "Branding and visual identity, typography, layout, print production, social/marketing creative"
+    }
+  ],
+  "experience": [
+    {
+      "company": "Ascent Business Solutions",
+      "title": "Graphic Designer",
+      "location": "Nagpur, India",
+      "dates": "Jul 2025 \u2013 present",
+      "bullets": [
+        "Built reusable design systems and visual templates that cut turnaround time and repetitive work.",
+        "Produced 100+ digital and print creatives including employee engagement, branding, recruitment, and onboarding collateral.",
+        "Worked with HR and management stakeholders across low revision cycles.",
+        "Managed print-ready files covering bleed, sizing, colour accuracy, typography, and visual hierarchy.",
+        "Utilised AI-assisted workflows via ChatGPT and Adobe Firefly for ideation and exploration."
+      ]
+    },
+    {
+      "company": "AT Creation",
+      "title": "UI/UX Designer",
+      "location": "Nagpur, India",
+      "dates": "Sep 2022 \u2013 Mar 2023",
+      "bullets": [
+        "Conducted usability testing and fed findings back into user flows and interface usability.",
+        "Created wireframes and interactive prototypes for digital products.",
+        "Worked with developers and stakeholders on design-to-development handoff.",
+        "Designed logos, visual identity systems, and brand guidelines for early-stage businesses.",
+        "Delivered social campaigns, branding assets, and brochures for startups and SMBs."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Bounceless",
+      "dates": "2024",
+      "bullets": [
+        "Executed a B2B UX case study delivering a cleaner verification experience for teams that depend on accurate email lists."
+      ]
+    },
+    {
+      "name": "Fashion Brand Social Campaign",
+      "dates": "Apr 2024",
+      "bullets": [
+        "Designed an Instagram and Facebook series that generated a 15% increase in follower engagement."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "RGCERT Chandrapur (Dr. Babasaheb Ambedkar Technological University)",
+      "detail": "B.Tech Computer Science, CGPA 8.03",
+      "dates": "June 2020 \u2013 June 2024"
+    }
+  ],
+  "emphasis": "Led with her UX process experience, Bounceless B2B case study, and Computer Science background to align directly with Saarthi's requirements for cross-team collaboration and technical feasibility.",
+  "omitted": [
+    "CorelDRAW omitted to keep skills focused on Figma and modern UX tooling",
+    "AT Creation marketing duplicate bullets omitted to avoid repetition across roles"
+  ]
+}

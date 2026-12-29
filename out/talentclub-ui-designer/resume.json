@@ -1,0 +1,71 @@
+{
+  "headline": "UI Designer",
+  "tagline": "Junior UI Designer with hands-on experience building reusable design systems and digital interfaces in Figma.",
+  "skills": [
+    {
+      "label": "Design & UI Tools",
+      "items": "Figma, Illustrator, Photoshop, CorelDRAW, Framer, Webflow, Miro, Notion"
+    },
+    {
+      "label": "Core Competencies",
+      "items": "Design systems, wireframing, prototyping, user flows, responsive design, usability testing, typography, layout"
+    }
+  ],
+  "experience": [
+    {
+      "company": "Ascent Business Solutions",
+      "title": "Graphic Designer",
+      "location": "Nagpur",
+      "dates": "Jul 2025 \u2013 present",
+      "bullets": [
+        "Built reusable design templates and visual systems that cut turnaround time and repetitive work.",
+        "Produced 100+ digital and print creatives including corporate communications and marketing collateral.",
+        "Managed print-ready file preparation including bleed, sizing, and colour accuracy.",
+        "Collaborated with HR and management stakeholders through low revision cycles.",
+        "Applied AI-assisted workflows using ChatGPT and Adobe Firefly for ideation and exploration."
+      ]
+    },
+    {
+      "company": "AT Creation",
+      "title": "UI/UX Designer",
+      "location": "Nagpur",
+      "dates": "Sep 2022 \u2013 Mar 2023",
+      "bullets": [
+        "Conducted usability testing and fed findings back into user flows and interface usability.",
+        "Created wireframes and interactive prototypes for early-stage digital products.",
+        "Worked directly with developers and stakeholders on design-to-development handoff.",
+        "Designed logos, visual identity systems, and brand guidelines for startups and SMBs.",
+        "Delivered social campaigns, branding assets, and brochures using Photoshop and Illustrator."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Bounceless",
+      "dates": "2024",
+      "bullets": [
+        "Designed a cleaner B2B verification experience for teams depending on accurate email lists.",
+        "Showcased structured B2B UI/UX workflow and Figma capability in a documented case study."
+      ]
+    },
+    {
+      "name": "Fashion Brand Social Campaign",
+      "dates": "Apr 2024",
+      "bullets": [
+        "Delivered an Instagram and Facebook series resulting in a 15% increase in follower engagement."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "RGCERT Chandrapur (Dr. Babasaheb Ambedkar Technological University)",
+      "detail": "B.Tech in Computer Science, CGPA 8.03 (Developer handoff credibility, technical feasibility conversations, systems thinking)",
+      "dates": "Jun 2020 \u2013 June 2024"
+    }
+  ],
+  "emphasis": "Led with Ascent's design systems and template work to match TalentClub's focus on component libraries, followed by AT Creation's wireframing and handoff experience.",
+  "omitted": [
+    "AT Creation startup branding kit \u2014 omitted to keep total bullet count concise.",
+    "Unlinked portfolio project titles (Zest Club, Potted Paradise, etc.) \u2014 omitted because they lack documented problem statements or outcomes."
+  ]
+}
