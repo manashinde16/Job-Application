@@ -1,0 +1,75 @@
+{
+  "headline": "UI/UX Designer",
+  "tagline": "UI/UX Designer with a B.Tech in Computer Science, bridging user research and technical implementation.",
+  "skills": [
+    {
+      "label": "Design & UX",
+      "items": "Figma, Wireframing, Prototyping, User Flows, Usability Testing, Design Systems, Responsive Design"
+    },
+    {
+      "label": "Visual & Brand",
+      "items": "Adobe Illustrator, Photoshop, CorelDRAW, Typography, Visual Identity, Print Production"
+    },
+    {
+      "label": "Tools & Workflow",
+      "items": "Framer, Webflow, Miro, Notion, AI-assisted workflows (ChatGPT, Adobe Firefly)"
+    }
+  ],
+  "experience": [
+    {
+      "company": "Ascent Business Solutions",
+      "title": "Graphic Designer",
+      "location": "Nagpur, Maharashtra, India",
+      "dates": "Jul 2025 \u2013 present",
+      "bullets": [
+        "Built reusable design templates and visual systems that cut turnaround time and repetitive work",
+        "Designed 100+ digital and print creatives spanning employee engagement, branding, recruitment, and onboarding",
+        "Worked with HR and management stakeholders across 5 cross-functional teams to maintain low revision cycles",
+        "Managed print-ready file production including bleed, sizing, and colour accuracy using typography and layout systems",
+        "Utilized AI-assisted workflows with ChatGPT and Adobe Firefly for ideation and visual exploration"
+      ]
+    },
+    {
+      "company": "AT Creation",
+      "title": "UI/UX Designer",
+      "location": "Nagpur, Maharashtra, India",
+      "dates": "Sep 2022 \u2013 Mar 2023",
+      "bullets": [
+        "Conducted usability testing and fed findings back into user flows and interface usability",
+        "Created wireframes and interactive prototypes for product visuals and interfaces",
+        "Collaborated with developers and stakeholders on design-to-development handoff",
+        "Designed logos, visual identity systems, and brand guidelines for early-stage businesses",
+        "Produced social campaigns, branding assets, and brochures for startups and SMBs using Photoshop and Illustrator"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Bounceless",
+      "dates": "2024",
+      "bullets": [
+        "Executed a B2B UX case study focused on building a cleaner verification experience for teams depending on accurate email lists",
+        "Demonstrated user flows and verification experience tailored to B2B workflows"
+      ]
+    },
+    {
+      "name": "Fashion Brand Social Campaign",
+      "dates": "Apr 2024",
+      "bullets": [
+        "Delivered an Instagram and Facebook series that achieved a 15% increase in follower engagement"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "RGCERT Chandrapur (Dr. Babasaheb Ambedkar Technological University)",
+      "detail": "B.Tech Computer Science, CGPA 8.03",
+      "dates": "June 2020 \u2013 June 2024"
+    }
+  ],
+  "emphasis": "Led with AT Creation's UI/UX process and the Bounceless B2B case study to match the UI/UX Designer role, while highlighting the computer science background for dev handoff credibility.",
+  "omitted": [
+    "Omitted secondary portfolio project titles lacking problem statements or outcomes (Zest Club, Potted Paradise, Design \u00d7 Engineering, Learnara, Common Ground, Foodbank, Domino's rethought) to keep the resume concise and focused.",
+    "Omitted duplicate creative bullets from AT Creation to ensure zero repetition across roles."
+  ]
+}
